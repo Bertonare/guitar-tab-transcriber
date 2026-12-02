@@ -1,0 +1,46 @@
+# Python & Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime Jobs, Stems & Transcribed Outputs
+backend/jobs_data/
+backend/output/
+backend/third_party/
+
+# AI Models, Checkpoints & Caches (NEVER upload to Git)
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+*.h5
+*.tflite
+*.pb
+*.th
+*.model
+models/
+checkpoints/
+.cache/
+
+# Frontend Dependencies, Build & Generated alphaTab Assets
+frontend/node_modules/
+frontend/dist/
+frontend/public/font/
+frontend/public/soundfont/
+*.sf2
+*.sf3
+
+# Environment & Logs
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
